@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Crumbs &amp; Comfort | Handmade Cookies</title>
+<!-- Google Fonts: Work Sans for body, Playfair Display for headings to give that elegant bakery vibe -->
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bakery: {
+              caramel: '#ec7f13',
+              cream: '#FDF8F2',
+              chocolate: '#3D2B1F',
+              beige: '#F5E6D3',
+              accent: '#A67C52'
+            }
+          },
+          fontFamily: {
+            sans: ['Work Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          borderRadius: {
+            'twelve': '12px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    h1, h2, h3, .heading-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    body {
+      font-family: 'Work Sans', sans-serif;
+      background-color: #FDF8F2; /* Cream Beige */
+      color: #3D2B1F; /* Chocolate tones */
+    }
+  </style>
+<style data-purpose="layout-utilities">
+    .hero-overlay {
+      background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+    }
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(61, 43, 31, 0.08);
+    }
+  </style>
+</head>
+<body class="antialiased">
+<!-- BEGIN: Navigation -->
+<nav class="sticky top-0 z-50 bg-bakery-cream/90 backdrop-blur-md border-b border-bakery-beige px-6 py-4 flex justify-between items-center" data-purpose="main-navigation">
+<div class="text-2xl font-serif font-bold text-bakery-chocolate tracking-tight">Crumbs &amp; Comfort</div>
+<div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-bakery-accent">
+<a class="hover:text-bakery-caramel transition" href="#about">Our Story</a>
+<a class="hover:text-bakery-caramel transition" href="#menu">Cookies</a>
+<a class="hover:text-bakery-caramel transition" href="#offers">Specials</a>
+</div>
+<button class="bg-bakery-caramel text-white px-5 py-2 rounded-twelve text-sm font-semibold hover:bg-opacity-90 transition">
+      Shop Now
+    </button>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<header class="relative h-[85vh] flex items-center justify-center overflow-hidden" data-purpose="hero-section">
+<!-- Hero Image Background -->
+<img alt="Freshly baked chocolate chip cookies" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEqlmoidxWGYyAmR-ENC5xIpvDydzYxCZHFUOa2hsIQe5F7jwRp9PSId1njYiDvMhIPEQQvmABO9VPbdedbE2WLiSrOcBUKmDTAH7oBy4SGANcSXKLnGstfPhJgNn8PNcjRXzE1VSw4LGzGhc-XB0lyKYi3KIJrNQm-n1ymyGOM0oxUCas5Z8HSU2tlaHQRmgDfqb7JEp9zsu7CROBsqvYvmgzOWKdffJJlrvq8DAqui9bIQO8xi7kMcUXYGbgoahbGQhU_b18iA"/>
+<div class="absolute inset-0 hero-overlay"></div>
+<div class="relative z-10 text-center px-6 max-w-3xl">
+<span class="text-bakery-cream font-medium tracking-[0.2em] uppercase text-sm mb-4 block">Est. 1995</span>
+<h1 class="text-5xl md:text-7xl text-white mb-6 leading-tight">Handmade with Love</h1>
+<p class="text-lg md:text-xl text-bakery-cream/90 mb-10 font-light italic">Warm, gooey, and delivered straight from our oven to your doorstep.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="bg-bakery-caramel text-white px-10 py-4 rounded-twelve text-lg font-semibold shadow-lg hover:transform hover:scale-105 transition-all" href="#menu">
+          Order Now
+        
+        </a><a class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-twelve text-lg font-semibold hover:bg-white/20 transition-all" href="#about">
+          Our Story
+        </a>
+</div>
+</div>
+</header>
+<!-- END: Hero Section -->
+<main>
+<!-- BEGIN: About Section -->
+<section class="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center" data-purpose="about-story" id="about">
+<div class="space-y-6">
+<h2 class="text-4xl text-bakery-chocolate">The Secret Ingredient is Family</h2>
+<div class="w-16 h-1 bg-bakery-caramel rounded-full"></div>
+<p class="text-bakery-chocolate/80 leading-relaxed text-lg">
+          Since 1995, Crumbs &amp; Comfort has been a staple of the neighborhood. What started in Grandma Martha's small kitchen has grown into a family legacy, but our recipe hasn't changed a bit. 
+        </p>
+<p class="text-bakery-chocolate/80 leading-relaxed text-lg">
+          We use real butter, organic flour, and hand-selected chocolate to ensure every bite feels like a warm hug. Every batch is measured by hand and baked with heart.
+        </p>
+<div class="pt-4 italic font-serif text-bakery-accent">
+          — The Thompson Family
+        </div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-bakery-beige rounded-twelve overflow-hidden">
+<!-- Placeholder for family bakery image -->
+<img alt="Family bakery history" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRquBGjvbFLm_P158cJMCXr2_D2Sik4ehNoAZg8uYFXrcvDHpOOFYaYKMj_AXVj_HB0YAjm3-M8P9Qp-tySdl3xsi1GecNfN0HEhv9VVnuVKQNWehAfBp9T4VujwkkqSIv3woTjeg6Kzdxn_SQEGeQ8_GrrInWiNQzVp10H-OCrLCHbrbstiEDnWTua2dK1dxoisDiFeQ4ZxFlh5mpcgLr_BSnNhjA8PLlZkDzqUKQk1JYCiZW_wpOGOoa5zRjwLKZRo7D1XuBcw"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-bakery-caramel text-white p-8 rounded-twelve hidden md:block">
+<p class="text-3xl font-serif">28+</p>
+<p class="text-xs uppercase tracking-widest font-bold">Years of Baking</p>
+</div>
+</div>
+</section>
+<!-- END: About Section -->
+<!-- BEGIN: Product Grid -->
+<section class="py-20 bg-bakery-beige/30 px-6" data-purpose="product-gallery" id="menu">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl text-bakery-chocolate mb-4">Our Signature Batches</h2>
+<p class="text-bakery-accent uppercase tracking-widest text-sm font-bold">Small batches, big flavor</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Cookie Card 1 -->
+<div class="bg-white p-4 rounded-twelve card-shadow group" data-purpose="cookie-card">
+<div class="overflow-hidden rounded-twelve aspect-square mb-6">
+<img alt="Classic Chocolate Chip" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4QOIMYYmQAbdkl9vHU67DqfchL8wLO1lMFfZ9Y97VlV-Uhua7l4fLfAuxtdVlYro121vGcL5U55xxjFIBzq9fJFly_NehJISm39WczYRCH5t_vJkcsth9lN_cBQKomEHk_6acrPTuZSPYR3ZAGVcZf-azvnbwIUw_6yLPEzdt2lydxdGZcdjCZyljCvxbwNQrvw7sexZ7idg308taJEWsBw0YdDr2-SGt4CpPM2kUKzMM8oUNWTgLFREim1Wsf0tZmcSISCK10Q"/>
+</div>
+<h3 class="text-xl mb-2 text-bakery-chocolate">Classic Chocolate Chip</h3>
+<p class="text-sm text-bakery-chocolate/60 mb-4 h-10 overflow-hidden">A perfect balance of semi-sweet chocolate and sea salt.</p>
+<div class="flex justify-between items-center">
+<span class="text-lg font-bold text-bakery-caramel">$3.50</span>
+<button class="bg-bakery-chocolate text-white px-4 py-2 rounded-twelve text-xs uppercase font-bold hover:bg-bakery-caramel transition">Add to Bag</button>
+</div>
+</div>
+<!-- Cookie Card 2 -->
+<div class="bg-white p-4 rounded-twelve card-shadow group" data-purpose="cookie-card">
+<div class="overflow-hidden rounded-twelve aspect-square mb-6">
+<img alt="Sea Salt Caramel" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyQQz-0nA4Q1XqfopKW6KTqOHlRAIxa8xoxs61RQmeniTOGB5HjRHZnr-YAgWVRVGRbvImAoeKcbrE1ZWELzCPw0En2QUmWLbMzCDjnpvRhQEwIO7YP8oZJpFXi7E_5k0v1VGFvvakc0Hn1q6ns07UOojZN6sx3_oyLhcG4mSLsXUSSBf_qT9095t_vtv7lafNj8vpvS5UVMwFXfs3Zmu2dRDoRpKhZdl4ws9VlMoZALMJmIRB7elWy7iMaFUiEQ1kD_A5Go9jcQ"/>
+</div>
+<h3 class="text-xl mb-2 text-bakery-chocolate">Sea Salt Caramel</h3>
+<p class="text-sm text-bakery-chocolate/60 mb-4 h-10 overflow-hidden">Stuffed with gooey house-made caramel and flaky Maldon salt.</p>
+<div class="flex justify-between items-center">
+<span class="text-lg font-bold text-bakery-caramel">$3.75</span>
+<button class="bg-bakery-chocolate text-white px-4 py-2 rounded-twelve text-xs uppercase font-bold hover:bg-bakery-caramel transition">Add to Bag</button>
+</div>
+</div>
+<!-- Cookie Card 3 -->
+<div class="bg-white p-4 rounded-twelve card-shadow group" data-purpose="cookie-card">
+<div class="overflow-hidden rounded-twelve aspect-square mb-6">
+<img alt="Double Chocolate" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAggUSMNG39a-3SWy1itAJ-csv61PNUqq-khHJU7koN6ZJ2hPqj-531i3sgfGhIe8Q0WufSXKS4OdezbW_GyoADh6qW-9rT3QRba76Dl2eSGG_avt9qOdZv2u-BaV3juLyrLA1MoIg5OGqRB6IjlMccJX_QtDBHVhQSPXCWsiQFsydytaKmc7SsnPouoAig-lxXhXc6KjHQYfeapGw4TCQbcLMetXg6VopujP0l5mPfdj21V-J3VZVEhn3nLvi2TbcxEnUX3buR2w"/>
+</div>
+<h3 class="text-xl mb-2 text-bakery-chocolate">Double Cocoa Dream</h3>
+<p class="text-sm text-bakery-chocolate/60 mb-4 h-10 overflow-hidden">Dutch-processed cocoa with white chocolate chunks.</p>
+<div class="flex justify-between items-center">
+<span class="text-lg font-bold text-bakery-caramel">$4.00</span>
+<button class="bg-bakery-chocolate text-white px-4 py-2 rounded-twelve text-xs uppercase font-bold hover:bg-bakery-caramel transition">Add to Bag</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Product Grid -->
+<!-- BEGIN: Special Offer -->
+<section class="py-12 bg-bakery-caramel" data-purpose="special-banner" id="offers">
+<div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-white text-center md:text-left">
+<div>
+<h2 class="text-3xl font-serif mb-2 italic">The Baker's Dozen Special</h2>
+<p class="text-lg opacity-90">Order 12 cookies and the 13th is on us! A sweet deal for sharing.</p>
+</div>
+<button class="mt-6 md:mt-0 bg-white text-bakery-caramel px-8 py-3 rounded-twelve font-bold text-lg hover:shadow-xl transition-all">
+          Get the Deal
+        </button>
+</div>
+</section>
+<!-- END: Special Offer -->
+<!-- BEGIN: Testimonials -->
+<section class="py-24 px-6" data-purpose="customer-reviews">
+<div class="max-w-4xl mx-auto">
+<h2 class="text-3xl text-center text-bakery-chocolate mb-16">Sweet Words from Our Fans</h2>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Testimonial 1 -->
+<div class="italic text-bakery-chocolate/80 space-y-4">
+<div class="flex text-bakery-caramel space-x-1">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+</div>
+<p class="text-lg">"The Sea Salt Caramel cookie is life-changing. It arrived still warm and perfectly chewy. Reminds me of my childhood!"</p>
+<p class="font-bold text-bakery-chocolate not-italic">— Sarah J., Local Foodie</p>
+</div>
+<!-- Testimonial 2 -->
+<div class="italic text-bakery-chocolate/80 space-y-4">
+<div class="flex text-bakery-caramel space-x-1">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+</div>
+<p class="text-lg">"I ordered a box for the office and they were gone in 10 minutes. The quality of the chocolate is just superior."</p>
+<p class="font-bold text-bakery-chocolate not-italic">— Michael R., Cookie Enthusiast</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+<!-- BEGIN: Final CTA -->
+<section class="py-24 bg-bakery-chocolate text-bakery-cream relative overflow-hidden" data-purpose="final-cta">
+<!-- Decorative background element -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-bakery-caramel/20 blur-3xl"></div>
+<div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+<h2 class="text-4xl md:text-5xl mb-8 leading-tight">Bring the Warmth Home</h2>
+<p class="text-xl mb-12 text-bakery-beige/70 max-w-xl mx-auto">Don't wait for a special occasion. Treat yourself to the best handmade cookies in town today.</p>
+<button class="bg-bakery-caramel text-white px-12 py-5 rounded-twelve text-xl font-bold shadow-2xl hover:bg-opacity-90 transition transform hover:-translate-y-1">
+          Order Online Now
+        </button>
+<div class="mt-12 flex justify-center space-x-8 text-sm uppercase tracking-widest opacity-60">
+<span>Fresh Daily</span>
+<span>•</span>
+<span>Local Delivery</span>
+<span>•</span>
+<span>Eco-Friendly Packing</span>
+</div>
+</div>
+</section>
+<!-- END: Final CTA -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-bakery-cream py-12 px-6 border-t border-bakery-beige text-bakery-chocolate" data-purpose="footer">
+<div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2">
+<div class="text-2xl font-serif font-bold mb-4">Crumbs &amp; Comfort</div>
+<p class="text-bakery-chocolate/60 max-w-sm">Handcrafting small-batch memories since 1995. Every cookie is a piece of our history, baked with premium ingredients and a dash of love.</p>
+</div>
+<div>
+<h4 class="font-bold uppercase text-xs mb-6 tracking-widest">Visit Us</h4>
+<p class="text-bakery-chocolate/60 text-sm">123 Baker's Lane<br/>Confectionary District<br/>Sweet City, SC 54321</p>
+</div>
+<div>
+<h4 class="font-bold uppercase text-xs mb-6 tracking-widest">Hours</h4>
+<p class="text-bakery-chocolate/60 text-sm">Mon - Fri: 8am - 6pm<br/>Sat - Sun: 9am - 4pm</p>
+</div>
+</div>
+<div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-bakery-beige flex flex-col md:row items-center justify-between text-xs text-bakery-chocolate/40">
+<p>© 2023 Crumbs &amp; Comfort Bakery. All rights reserved.</p>
+<div class="mt-4 md:mt-0 flex space-x-6">
+<a class="hover:underline" href="#">Privacy Policy</a>
+<a class="hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>
